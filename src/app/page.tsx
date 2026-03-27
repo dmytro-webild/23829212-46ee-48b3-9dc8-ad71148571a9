@@ -44,14 +44,14 @@ export default function LandingPage() {
       title="Scale Intelligence. Accelerate Growth."
       description="Unlock the full potential of your business with our enterprise-grade AI platform. Build, deploy, and scale intelligent systems in minutes."
       testimonials={[
-        { name: "Alex Rivera", handle: "@alexr", testimonial: "NexAI completely transformed our data workflow. Incredible performance.", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BX6ALiVndA7CQXfxn1g5AVae8R/portrait-of-a-confident-software-enginee-1774623021610-e6b543c4.png" },
+        { name: "Alex Rivera", handle: "@alexr", testimonial: "NexAI completely transformed our data workflow. Incredible performance.", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BX6ALiVndA7CQXfxn1g5AVae8R/portrait-of-a-confident-software-enginee-1774623021610-e6b543c4.png?_wi=1" },
         { name: "Sarah Chen", handle: "@sarahc", testimonial: "The most intuitive platform for developers I've ever used. Essential tool.", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BX6ALiVndA7CQXfxn1g5AVae8R/portrait-of-a-female-product-designer-pr-1774623019958-22152633.png" },
         { name: "Marcus Thorne", handle: "@mthorne", testimonial: "A breakthrough in AI deployment speeds. Exceptional quality.", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BX6ALiVndA7CQXfxn1g5AVae8R/portrait-of-a-smiling-cto-professional-t-1774623019051-a6515598.png" },
         { name: "Elena Voss", handle: "@elena_v", testimonial: "Reliability and scale have never looked this good. Highly recommend.", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BX6ALiVndA7CQXfxn1g5AVae8R/portrait-of-a-lead-researcher-serious-in-1774623019388-ab2263da.png" },
-        { name: "Julian King", handle: "@jking", testimonial: "The analytics engine is years ahead of the competition.", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BX6ALiVndA7CQXfxn1g5AVae8R/portrait-of-a-confident-software-enginee-1774623021610-e6b543c4.png" },
+        { name: "Julian King", handle: "@jking", testimonial: "The analytics engine is years ahead of the competition.", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BX6ALiVndA7CQXfxn1g5AVae8R/portrait-of-a-confident-software-enginee-1774623021610-e6b543c4.png?_wi=2" },
       ]}
       imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BX6ALiVndA7CQXfxn1g5AVae8R/futuristic-ai-dashboard-interface-with-n-1774623020261-98828d51.png"
-      videoSrc="https://www.w3schools.com/howto/mov_bbb.mp4"
+      videoSrc="https://www.w3schools.com/howto/mov_bbb.mp4?_wi=1"
       buttons={[{ text: "Get Started", href: "#" }, { text: "View Demo", href: "#" }]}
     />
   </div>
@@ -69,7 +69,7 @@ export default function LandingPage() {
       ]}
       imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BX6ALiVndA7CQXfxn1g5AVae8R/clean-software-engineer-workspace-with-m-1774623022909-7e830eda.png"
       mediaAnimation="slide-up"
-      videoSrc="https://www.w3schools.com/howto/mov_bbb.mp4"
+      videoSrc="https://www.w3schools.com/howto/mov_bbb.mp4?_wi=2"
     />
   </div>
 
@@ -94,11 +94,11 @@ export default function LandingPage() {
       useInvertedBackground={true}
       animationType="slide-up"
       testimonials={[
-        { id: "1", name: "Sarah Johnson", handle: "@sarahj", testimonial: "NexAI is a game changer for our operations.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BX6ALiVndA7CQXfxn1g5AVae8R/dark-abstract-tech-pattern-glassmorphism-1774623021829-65d2cfc0.png" },
+        { id: "1", name: "Sarah Johnson", handle: "@sarahj", testimonial: "NexAI is a game changer for our operations.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BX6ALiVndA7CQXfxn1g5AVae8R/dark-abstract-tech-pattern-glassmorphism-1774623021829-65d2cfc0.png?_wi=1" },
         { id: "2", name: "Michael Chen", handle: "@mchen", testimonial: "Best in class support and platform stability.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BX6ALiVndA7CQXfxn1g5AVae8R/dark-abstract-tech-pattern-glassmorphism-1774623020194-a1a3ff98.png" },
         { id: "3", name: "Emily Rodriguez", handle: "@erod", testimonial: "Scaling was seamless. Highly recommended.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BX6ALiVndA7CQXfxn1g5AVae8R/dark-abstract-tech-pattern-glassmorphism-1774623019367-f93055bf.png" },
         { id: "4", name: "David Kim", handle: "@dkim", testimonial: "The AI integration was flawless.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BX6ALiVndA7CQXfxn1g5AVae8R/dark-abstract-tech-pattern-glassmorphism-1774623019241-5137d43f.png" },
-        { id: "5", name: "Sofia Bell", handle: "@sbell", testimonial: "Unparalleled performance under load.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BX6ALiVndA7CQXfxn1g5AVae8R/dark-abstract-tech-pattern-glassmorphism-1774623021829-65d2cfc0.png" },
+        { id: "5", name: "Sofia Bell", handle: "@sbell", testimonial: "Unparalleled performance under load.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BX6ALiVndA7CQXfxn1g5AVae8R/dark-abstract-tech-pattern-glassmorphism-1774623021829-65d2cfc0.png?_wi=2" },
       ]}
       title="Trusted by Innovators"
       description="Hear from companies leading the charge in their respective industries."
