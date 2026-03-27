@@ -60,7 +60,7 @@ export default function LandingPage() {
           handle: "@alexr",
           testimonial: "NexAI completely transformed our data workflow. Incredible performance.",
           rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BX6ALiVndA7CQXfxn1g5AVae8R/portrait-of-a-confident-software-enginee-1774623021610-e6b543c4.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BX6ALiVndA7CQXfxn1g5AVae8R/portrait-of-a-confident-software-enginee-1774623021610-e6b543c4.png?_wi=1",
         },
         {
           name: "Sarah Chen",
@@ -88,11 +88,11 @@ export default function LandingPage() {
           handle: "@jking",
           testimonial: "The analytics engine is years ahead of the competition.",
           rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BX6ALiVndA7CQXfxn1g5AVae8R/portrait-of-a-confident-software-enginee-1774623021610-e6b543c4.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BX6ALiVndA7CQXfxn1g5AVae8R/portrait-of-a-confident-software-enginee-1774623021610-e6b543c4.png?_wi=2",
         },
       ]}
       imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BX6ALiVndA7CQXfxn1g5AVae8R/futuristic-ai-dashboard-interface-with-n-1774623020261-98828d51.png"
-      videoSrc="https://www.w3schools.com/howto/mov_bbb.mp4"
+      videoSrc="https://www.w3schools.com/howto/mov_bbb.mp4?_wi=1"
       buttons={[
         {
           text: "Get Started",
@@ -128,7 +128,7 @@ export default function LandingPage() {
       ]}
       imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BX6ALiVndA7CQXfxn1g5AVae8R/clean-software-engineer-workspace-with-m-1774623022909-7e830eda.png"
       mediaAnimation="slide-up"
-      videoSrc="https://www.w3schools.com/howto/mov_bbb.mp4"
+      videoSrc="https://www.w3schools.com/howto/mov_bbb.mp4?_wi=2"
     />
   </div>
 
@@ -172,7 +172,7 @@ export default function LandingPage() {
           name: "Sarah Johnson",
           handle: "@sarahj",
           testimonial: "NexAI is a game changer for our operations.",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BX6ALiVndA7CQXfxn1g5AVae8R/dark-abstract-tech-pattern-glassmorphism-1774623021829-65d2cfc0.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BX6ALiVndA7CQXfxn1g5AVae8R/dark-abstract-tech-pattern-glassmorphism-1774623021829-65d2cfc0.png?_wi=1",
         },
         {
           id: "2",
@@ -200,7 +200,7 @@ export default function LandingPage() {
           name: "Sofia Bell",
           handle: "@sbell",
           testimonial: "Unparalleled performance under load.",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BX6ALiVndA7CQXfxn1g5AVae8R/dark-abstract-tech-pattern-glassmorphism-1774623021829-65d2cfc0.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BX6ALiVndA7CQXfxn1g5AVae8R/dark-abstract-tech-pattern-glassmorphism-1774623021829-65d2cfc0.png?_wi=2",
         },
       ]}
       title="Trusted by Innovators"
